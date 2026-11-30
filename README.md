@@ -64,6 +64,11 @@ Code-first solid modeling (CSG). OpenSCAD is the widely used baseline; ImplicitC
 - https://librecad.org/ — https://github.com/LibreCAD/LibreCAD ![GitHub stars](https://img.shields.io/github/stars/LibreCAD/LibreCAD?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F10%2F17-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/LibreCAD/LibreCAD?style=flat)
 - https://qcad.org/en/ — https://github.com/qcad/qcad ![GitHub stars](https://img.shields.io/github/stars/qcad/qcad?style=flat&label=%E2%AD%90) ![Last commit](https://img.shields.io/github/last-commit/qcad/qcad?style=flat)
 
+### CADCraft
+Open-source (Apache-2.0), clean-room 2D/3D CAD in pure Rust by the ArtCraft team, mostly 2D drafting today: reads DXF (R12–2018) and DWG (R13–2018), writes R2000, exports SVG/PNG/PDF, AutoLISP, and a built-in MCP server for agent control. macOS, Windows, Linux, FreeBSD and browser (WebAssembly); early development.
+
+- https://github.com/storytold/cadcraft ![New](https://img.shields.io/badge/-NEW-red?style=flat) ![GitHub stars](https://img.shields.io/github/stars/storytold/cadcraft?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F11%2F28-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/storytold/cadcraft?style=flat)
+
 ### OpenCAD Studio
 Rust-based 2D/3D CAD with native DWG/DXF read/write and GPU-accelerated rendering — a young, fast-growing open-source AutoCAD-style drafting app.
 

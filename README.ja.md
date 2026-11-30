@@ -62,6 +62,11 @@ DXF 製図に特化した 2D CAD。
 - https://librecad.org/ — https://github.com/LibreCAD/LibreCAD ![GitHub stars](https://img.shields.io/github/stars/LibreCAD/LibreCAD?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F10%2F17-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/LibreCAD/LibreCAD?style=flat)
 - https://qcad.org/en/ — https://github.com/qcad/qcad ![GitHub stars](https://img.shields.io/github/stars/qcad/qcad?style=flat&label=%E2%AD%90) ![Last commit](https://img.shields.io/github/last-commit/qcad/qcad?style=flat)
 
+### CADCraft
+ArtCraft チームが純 Rust で書いたオープンソース(Apache-2.0)のクリーンルーム実装 2D/3D CAD。現状は 2D 製図が中心で、DXF(R12〜2018)と DWG(R13〜2018)の読み込み、R2000 での保存、SVG/PNG/PDF 書き出し、AutoLISP、エージェント操作用の MCP サーバーを内蔵。macOS・Windows・Linux・FreeBSD とブラウザ(WebAssembly)で動作。開発初期段階。
+
+- https://github.com/storytold/cadcraft ![New](https://img.shields.io/badge/-NEW-red?style=flat) ![GitHub stars](https://img.shields.io/github/stars/storytold/cadcraft?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F11%2F28-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/storytold/cadcraft?style=flat)
+
 ### OpenCAD Studio
 DWG/DXF のネイティブ読み書きと GPU 加速描画を備えた Rust 製 2D/3D CAD。急成長中の AutoCAD 風オープンソース製図アプリ。
 
