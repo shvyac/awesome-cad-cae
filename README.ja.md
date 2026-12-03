@@ -34,7 +34,7 @@
 
 - https://www.freecad.org/
 - https://blog.freecad.org/2026/03/25/freecad-version-1-1-released/ — 1.1 リリースノート
-- https://github.com/FreeCAD/FreeCAD ![GitHub stars](https://img.shields.io/github/stars/FreeCAD/FreeCAD?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F09%2F28-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/FreeCAD/FreeCAD?style=flat)
+- https://github.com/FreeCAD/FreeCAD ![GitHub stars](https://img.shields.io/github/stars/FreeCAD/FreeCAD?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F12%2F03-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/FreeCAD/FreeCAD?style=flat)
 - https://wiki.freecad.org/
 
 ### SolveSpace
@@ -65,27 +65,32 @@ DXF 製図に特化した 2D CAD。
 ### CADCraft
 ArtCraft チームが純 Rust で書いたオープンソース(Apache-2.0)のクリーンルーム実装 2D/3D CAD。現状は 2D 製図が中心で、DXF(R12〜2018)と DWG(R13〜2018)の読み込み、R2000 での保存、SVG/PNG/PDF 書き出し、AutoLISP、エージェント操作用の MCP サーバーを内蔵。macOS・Windows・Linux・FreeBSD とブラウザ(WebAssembly)で動作。開発初期段階。
 
-- https://github.com/storytold/cadcraft ![New](https://img.shields.io/badge/-NEW-red?style=flat) ![GitHub stars](https://img.shields.io/github/stars/storytold/cadcraft?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F11%2F28-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/storytold/cadcraft?style=flat)
+- https://github.com/storytold/cadcraft ![GitHub stars](https://img.shields.io/github/stars/storytold/cadcraft?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F11%2F28-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/storytold/cadcraft?style=flat)
 
 ### OpenCAD Studio
 DWG/DXF のネイティブ読み書きと GPU 加速描画を備えた Rust 製 2D/3D CAD。急成長中の AutoCAD 風オープンソース製図アプリ。
 
-- https://github.com/HakanSeven12/OpenCADStudio ![GitHub stars](https://img.shields.io/github/stars/HakanSeven12/OpenCADStudio?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F10%2F25-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/HakanSeven12/OpenCADStudio?style=flat)
+- https://github.com/HakanSeven12/OpenCADStudio ![GitHub stars](https://img.shields.io/github/stars/HakanSeven12/OpenCADStudio?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F11%2F29-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/HakanSeven12/OpenCADStudio?style=flat)
+
+### MitCad
+Windows / Linux / macOS 向けのオープンソース（MIT）パラメトリックデスクトップ CAD。拘束スケッチ、フィーチャタイムライン、ジョイント付きアセンブリ、3D プリント用スライサー連携、内蔵 MCP サーバを備え、FreeCAD・Fusion 360（.f3d）・Inventor（.ipt）・DWG・IFC・Rhino ファイルを履歴付きで読み込める。
+
+- https://mitcad.org/ — https://github.com/mitcad/Mitcad ![New](https://img.shields.io/badge/-NEW-red?style=flat) ![GitHub stars](https://img.shields.io/github/stars/mitcad/Mitcad?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F12%2F03-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/mitcad/Mitcad?style=flat)
 
 ### BRL-CAD
 対話型 3D エディタとレイトレーサを備えたクロスプラットフォームの組み合わせソリッドモデリング。軍事／工学 CAD での長い歴史。
 
 - https://brlcad.org/
-- https://github.com/BRL-CAD/brlcad ![GitHub stars](https://img.shields.io/github/stars/BRL-CAD/brlcad?style=flat&label=%E2%AD%90) ![Last commit](https://img.shields.io/github/last-commit/BRL-CAD/brlcad?style=flat)
+- https://github.com/BRL-CAD/brlcad ![GitHub stars](https://img.shields.io/github/stars/BRL-CAD/brlcad?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F11%2F10-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/BRL-CAD/brlcad?style=flat)
 
-### LeoCAD / CAD Sketcher / jsketcher / Fornjot / OpenDraft
+### LeoCAD / CAD Sketcher / jsketcher / Fornjot / LoriCAD
 ニッチ／実験的 CAD：LEGO CAD、Blender 拘束スケッチャ、ブラウザ CAD、Rust B-Rep カーネル実験（Fornjot — プロジェクト終了、リポジトリはアーカイブ済み）、Rust 製 2D CAD（OpenDraft）。
 
 - https://www.leocad.org/ — https://github.com/leozide/leocad ![GitHub stars](https://img.shields.io/github/stars/leozide/leocad?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F09%2F20-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/leozide/leocad?style=flat)
 - https://www.cadsketcher.com/ — https://github.com/hlorus/CAD_Sketcher ![GitHub stars](https://img.shields.io/github/stars/hlorus/CAD_Sketcher?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F09%2F28-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/hlorus/CAD_Sketcher?style=flat)
 - https://web-cad.org/ — https://github.com/xibyte/jsketcher ![GitHub stars](https://img.shields.io/github/stars/xibyte/jsketcher?style=flat&label=%E2%AD%90) ![Last commit](https://img.shields.io/github/last-commit/xibyte/jsketcher?style=flat)
 - https://www.fornjot.app/ — https://github.com/hannobraun/fornjot ![GitHub stars](https://img.shields.io/github/stars/hannobraun/fornjot?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2024%2F03%2F21-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/hannobraun/fornjot?style=flat)（アーカイブ済み）
-- https://github.com/JamesHodgkins/OpenDraft ![GitHub stars](https://img.shields.io/github/stars/JamesHodgkins/OpenDraft?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F10%2F25-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/JamesHodgkins/OpenDraft?style=flat)
+- https://github.com/OpenEngineeringSoftware/LoriCAD ![GitHub stars](https://img.shields.io/github/stars/OpenEngineeringSoftware/LoriCAD?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F12%2F01-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/OpenEngineeringSoftware/LoriCAD?style=flat)
 
 ### CodeToCAD
 単一の API 面から CAD/FEA ツールを駆動することを目指す Python スクリプトフレームワーク。
@@ -97,7 +102,7 @@ KCL モデリング言語と GPU 加速クラウド幾何エンジンを使う�
 
 - https://zoo.dev/
 - https://zoo.dev/docs/kcl
-- https://github.com/KittyCAD/modeling-app ![GitHub stars](https://img.shields.io/github/stars/KittyCAD/modeling-app?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F10%2F21-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/KittyCAD/modeling-app?style=flat)
+- https://github.com/KittyCAD/modeling-app ![GitHub stars](https://img.shields.io/github/stars/KittyCAD/modeling-app?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F12%2F02-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/KittyCAD/modeling-app?style=flat)
 
 ### CADAM
 Adam（YC W25）によるオープンソースの Text-to-CAD Web アプリ。自然言語で部品を記述するとパラメトリックな OpenSCAD モデルを生成し、ブラウザ（WASM）上でスライダー調整・STL/SCAD 出力が可能。
@@ -109,7 +114,7 @@ Adam（YC W25）によるオープンソースの Text-to-CAD Web アプリ。�
 AI コーディングエージェント（Claude Code、Codex、Cursor、Gemini、Copilot など）向けの MIT ライセンス CAD スキル／プラグイン集。エージェントが build123d（OCCT）の Python スクリプトを書き、STEP / STL / 3MF / GLB を生成。ライブ CAD ビューア付きでワンライン導入。追加スキルとして DFM / DfAM チェック、寸法入り製図 PDF、DXF、URDF / SRDF / SDF ロボット記述、G-code スライス（OrcaSlicer）、製造サービス事前チェック（SendCutSend、Bambu Lab）を備える。
 
 - https://www.texttocad.dev/
-- https://github.com/earthtojake/text-to-cad ![New](https://img.shields.io/badge/-NEW-red?style=flat) ![GitHub stars](https://img.shields.io/github/stars/earthtojake/text-to-cad?style=flat&label=%E2%AD%90) ![Last commit](https://img.shields.io/github/last-commit/earthtojake/text-to-cad?style=flat) ![Release date](https://img.shields.io/badge/release-2026%2F11%2F06-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/earthtojake/text-to-cad?style=flat)
+- https://github.com/earthtojake/text-to-cad ![GitHub stars](https://img.shields.io/github/stars/earthtojake/text-to-cad?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F12%2F02-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/earthtojake/text-to-cad?style=flat) ![Last commit](https://img.shields.io/github/last-commit/earthtojake/text-to-cad?style=flat)
 
 ### 商用 CAD（参考）
 広く使われる商用 MCAD。相互運用の文脈（STEP 交換、学習資料）に有用。
@@ -131,7 +136,7 @@ FreeCAD、CadQuery、多くの CAE プリプロセッサの下で使われる幾
 
 - https://dev.opencascade.org/
 - https://occt3d.com/
-- https://github.com/Open-Cascade-SAS/OCCT ![GitHub stars](https://img.shields.io/github/stars/Open-Cascade-SAS/OCCT?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F07%2F30-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/Open-Cascade-SAS/OCCT?style=flat)
+- https://github.com/Open-Cascade-SAS/OCCT ![GitHub stars](https://img.shields.io/github/stars/Open-Cascade-SAS/OCCT?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F11%2F22-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/Open-Cascade-SAS/OCCT?style=flat)
 
 ### CadQuery
 OCCT 上の Python パラメトリック CAD — 流暢な API、STEP/STL/AMF/3MF 出力、ヘッドレス向け CQGI。
@@ -155,7 +160,7 @@ OCCT への Python バインディング（CadQuery／build123d が使うのは 
 メッシュ（三角形）ベースのロバストな幾何ライブラリ。高速・確実なブーリアン演算で、OpenSCAD の Manifold バックエンドや Blender の Manifold ブーリアンソルバで採用。C++ / Python / JS(WASM) バインディング。
 
 - https://manifoldcad.org/
-- https://github.com/elalish/manifold ![GitHub stars](https://img.shields.io/github/stars/elalish/manifold?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F09%2F25-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/elalish/manifold?style=flat)
+- https://github.com/elalish/manifold ![GitHub stars](https://img.shields.io/github/stars/elalish/manifold?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F11%2F13-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/elalish/manifold?style=flat)
 
 ### Truck
 RICOS（日本）による Rust 製 B-Rep CAD カーネル。NURBS / トポロジー / メッシュ化 / WebGPU 描画をモジュール単位で提供。
@@ -187,11 +192,16 @@ CAD、CAM、CAE ツール間の耐久性のある交換フォーマット。
 - DXF / DWG — 2D 製図の交換
 
 ### ブラウザで DWG / DXF
-- https://github.com/mlightcad/cad-viewer ![GitHub stars](https://img.shields.io/github/stars/mlightcad/cad-viewer?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F10%2F23-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/mlightcad/cad-viewer?style=flat) — バックエンド不要、ブラウザだけで動く DXF/DWG ビューア／エディタ（Three.js/WebGL）
+- https://github.com/mlightcad/cad-viewer ![GitHub stars](https://img.shields.io/github/stars/mlightcad/cad-viewer?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F12%2F03-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/mlightcad/cad-viewer?style=flat) — バックエンド不要、ブラウザだけで動く DXF/DWG ビューア／エディタ（Three.js/WebGL）
 
 ### UFF / MDF（試験 ↔ CAE）
 - UFF Dataset 58/55 — モード／FRF 交換（TAC の pyUFF を参照）
 - ASAM MDF/MF4 — 計測ログ（TAC の asammdf を参照）
+
+### cadmpeg
+ネイティブ CAD ファイル（SolidWorks、Fusion 360、Inventor、CATIA、Creo、NX、Rhino、FreeCAD など）を調べ、中立 IR 経由で STEP に変換するオープンソース（Apache-2.0）の CLI／Rust ライブラリ。クリーンルーム方式でベンダー SDK は使わない。対応レベルは形式ごとに異なる。
+
+- https://github.com/cadmpeg/cadmpeg ![New](https://img.shields.io/badge/-NEW-red?style=flat) ![GitHub stars](https://img.shields.io/github/stars/cadmpeg/cadmpeg?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F11%2F13-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/cadmpeg/cadmpeg?style=flat)
 
 ---
 
@@ -298,7 +308,7 @@ ParaView や多くの CAE ビューアの基盤となる Visualization Toolkit�
 ### PyVista / pygmsh / meshzoo
 VTK と Gmsh の Python 層：3D プロットとメッシュ解析を簡潔に行う PyVista、Python から Gmsh を操作する pygmsh、標準的な領域向けの簡易メッシュ集 meshzoo。
 
-- https://github.com/pyvista/pyvista ![GitHub stars](https://img.shields.io/github/stars/pyvista/pyvista?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F10%2F11-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/pyvista/pyvista?style=flat)
+- https://github.com/pyvista/pyvista ![GitHub stars](https://img.shields.io/github/stars/pyvista/pyvista?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F11%2F24-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/pyvista/pyvista?style=flat)
 - https://github.com/nschloe/pygmsh ![GitHub stars](https://img.shields.io/github/stars/nschloe/pygmsh?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2022%2F01%2F28-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/nschloe/pygmsh?style=flat)
 - https://github.com/meshpro/meshzoo ![GitHub stars](https://img.shields.io/github/stars/meshpro/meshzoo?style=flat&label=%E2%AD%90) ![Last commit](https://img.shields.io/github/last-commit/meshpro/meshzoo?style=flat)
 
@@ -341,7 +351,7 @@ Python 向けの三角形／四面体メッシュ生成（MeshPy）、ジオメ�
 Abaqus 風のオープンソース 3D 構造 FEM（ccx/cgx）。PrePoMax は現代的な Windows GUI のプリ／ポストプロセッサ（OCCT CAD 取り込み、Netgen/Gmsh メッシング）。
 
 - https://www.dhondt.de/ — CalculiX official
-- https://github.com/Dhondtguido/CalculiX ![GitHub stars](https://img.shields.io/github/stars/Dhondtguido/CalculiX?style=flat&label=%E2%AD%90) ![Last commit](https://img.shields.io/github/last-commit/Dhondtguido/CalculiX?style=flat)
+- https://github.com/Dhondtguido/CalculiX ![GitHub stars](https://img.shields.io/github/stars/Dhondtguido/CalculiX?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F11%2F25-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/Dhondtguido/CalculiX?style=flat)
 - https://github.com/calculix
 - https://prepomax.fs.um.si/ — PrePoMax
 - https://gitlab.com/MatejB/PrePoMax
@@ -378,7 +388,7 @@ Abaqus 風のオープンソース 3D 構造 FEM（ccx/cgx）。PrePoMax は現�
 ### 軽量 Python FEA
 教育用および 2D 構造スクリプト。
 
-- https://github.com/anastruct/anaStruct ![GitHub stars](https://img.shields.io/github/stars/anastruct/anaStruct?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F06%2F06-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/anastruct/anaStruct?style=flat) — 2D structural analysis
+- https://github.com/anastruct/anaStruct ![GitHub stars](https://img.shields.io/github/stars/anastruct/anaStruct?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F10%2F31-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/anastruct/anaStruct?style=flat) — 2D structural analysis
 - https://github.com/AppliedMechanics-EAFIT/SolidsPy ![GitHub stars](https://img.shields.io/github/stars/AppliedMechanics-EAFIT/SolidsPy?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2020%2F09%2F14-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/AppliedMechanics-EAFIT/SolidsPy?style=flat) — 2D FEM
 - https://github.com/CALFEM — CALFEM educational FEM
 - https://github.com/JorgeDeLosSantos/nusa ![GitHub stars](https://img.shields.io/github/stars/JorgeDeLosSantos/nusa?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F10%2F17-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/JorgeDeLosSantos/nusa?style=flat) — FEM による簡易構造解析
@@ -419,7 +429,7 @@ MATLAB/Octave マルチフィジックスツールボックス（FEATool）、�
 数値計算の基盤部品：非構造メッシュ上の性能可搬な並列計算（PyOP2）、Python の代数的マルチグリッドソルバ（pyamg）、最適化された BLAS ライブラリ（OpenBLAS）。
 
 - https://github.com/OP2/PyOP2 ![GitHub stars](https://img.shields.io/github/stars/OP2/PyOP2?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2024%2F11%2F22-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/OP2/PyOP2?style=flat) — アーカイブ済み
-- https://github.com/pyamg/pyamg ![GitHub stars](https://img.shields.io/github/stars/pyamg/pyamg?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2025%2F08%2F23-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/pyamg/pyamg?style=flat)
+- https://github.com/pyamg/pyamg ![GitHub stars](https://img.shields.io/github/stars/pyamg/pyamg?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F10%2F30-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/pyamg/pyamg?style=flat)
 - https://github.com/OpenMathLib/OpenBLAS ![GitHub stars](https://img.shields.io/github/stars/OpenMathLib/OpenBLAS?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F07%2F16-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/OpenMathLib/OpenBLAS?style=flat)
 
 ---
@@ -492,7 +502,7 @@ UMAT / UEL ユーザーサブルーチンの集まりと、Abaqus と Intel Fort
 マルチフィジックス PDE ソルバと勾配ベースの空力形状最適化。
 
 - https://su2code.github.io/
-- https://github.com/su2code/SU2 ![GitHub stars](https://img.shields.io/github/stars/su2code/SU2?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F04%2F27-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/su2code/SU2?style=flat)
+- https://github.com/su2code/SU2 ![GitHub stars](https://img.shields.io/github/stars/su2code/SU2?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F10%2F30-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/su2code/SU2?style=flat)
 
 ### Palabos / Lethe / x3d2
 格子ボルツマン CFD（Palabos）；高次 CG CFD–DEM（Lethe）；GPU 高次有限差分 CFD（x3d2 / Xcompact3d 系統）。
@@ -505,12 +515,12 @@ UMAT / UEL ユーザーサブルーチンの集まりと、Abaqus と Intel Fort
 NIST の火災駆動流れ CFD。Smokeview 可視化付き。
 
 - https://pages.nist.gov/fds-smv/
-- https://github.com/firemodels/fds ![GitHub stars](https://img.shields.io/github/stars/firemodels/fds?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F07%2F10-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/firemodels/fds?style=flat)
+- https://github.com/firemodels/fds ![GitHub stars](https://img.shields.io/github/stars/firemodels/fds?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F11%2F17-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/firemodels/fds?style=flat)
 
 ### Foam-Agent
 OpenFOAM のワークフローをエンドツーエンドで自動化する LLM マルチエージェントフレームワーク。自然言語の記述からメッシュ生成・ケース設定・実行・エラー修正まで行う（CMAME 掲載論文）。
 
-- https://github.com/csml-rpi/Foam-Agent ![GitHub stars](https://img.shields.io/github/stars/csml-rpi/Foam-Agent?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F04%2F01-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/csml-rpi/Foam-Agent?style=flat)
+- https://github.com/csml-rpi/Foam-Agent ![GitHub stars](https://img.shields.io/github/stars/csml-rpi/Foam-Agent?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F12%2F03-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/csml-rpi/Foam-Agent?style=flat)
 
 ---
 
@@ -535,13 +545,13 @@ OpenFOAM のワークフローをエンドツーエンドで自動化する LLM 
 ### OpenMDAO / pyDOE
 システム解析と多分野最適化のための高性能 Python プラットフォーム（OpenMDAO）；実験計画法ライブラリ（pyDOE）。
 
-- https://github.com/OpenMDAO/OpenMDAO ![GitHub stars](https://img.shields.io/github/stars/OpenMDAO/OpenMDAO?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F09%2F10-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/OpenMDAO/OpenMDAO?style=flat)
-- https://github.com/pydoe/pydoe ![GitHub stars](https://img.shields.io/github/stars/pydoe/pydoe?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F10%2F21-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/pydoe/pydoe?style=flat)
+- https://github.com/OpenMDAO/OpenMDAO ![GitHub stars](https://img.shields.io/github/stars/OpenMDAO/OpenMDAO?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F10%2F27-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/OpenMDAO/OpenMDAO?style=flat)
+- https://github.com/pydoe/pydoe ![GitHub stars](https://img.shields.io/github/stars/pydoe/pydoe?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F11%2F27-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/pydoe/pydoe?style=flat)
 
 ### CasADi / YALMIP
 自動微分を備えた数値最適化のシンボリックフレームワーク（CasADi）；最適化モデリング用の MATLAB ツールボックス（YALMIP）。
 
-- https://github.com/casadi/casadi ![GitHub stars](https://img.shields.io/github/stars/casadi/casadi?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F09%2F16-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/casadi/casadi?style=flat)
+- https://github.com/casadi/casadi ![GitHub stars](https://img.shields.io/github/stars/casadi/casadi?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F10%2F27-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/casadi/casadi?style=flat)
 - https://github.com/yalmip/YALMIP ![GitHub stars](https://img.shields.io/github/stars/yalmip/YALMIP?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2025%2F06%2F26-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/yalmip/YALMIP?style=flat)
 
 ---
@@ -555,7 +565,7 @@ OpenFOAM のワークフローをエンドツーエンドで自動化する LLM 
 
 - https://www.mbdyn.org/ — https://public.gitlab.polimi.it/DAER/mbdyn
 - https://projectchrono.org/ — https://github.com/projectchrono/chrono ![GitHub stars](https://img.shields.io/github/stars/projectchrono/chrono?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F04%2F07-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/projectchrono/chrono?style=flat)
-- https://github.com/simbody/simbody ![GitHub stars](https://img.shields.io/github/stars/simbody/simbody?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2025%2F05%2F17-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/simbody/simbody?style=flat)
+- https://github.com/simbody/simbody ![GitHub stars](https://img.shields.io/github/stars/simbody/simbody?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F11%2F05-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/simbody/simbody?style=flat)
 - https://github.com/jgerstmayr/EXUDYN ![GitHub stars](https://img.shields.io/github/stars/jgerstmayr/EXUDYN?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F10%2F09-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/jgerstmayr/EXUDYN?style=flat)
 
 ### OpenSim / Pinocchio
@@ -575,14 +585,14 @@ CAE 結果と実機試験を突き合わせるためのツール — 計測デ�
 #### asammdf
 ASAM MDF/MF4 計測ファイル向けの高速 Python リーダ／ライタ／GUI（自動車／航空宇宙リグ、CAN/LIN）。
 
-- https://github.com/danielhrisca/asammdf ![GitHub stars](https://img.shields.io/github/stars/danielhrisca/asammdf?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F10%2F21-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/danielhrisca/asammdf?style=flat)
+- https://github.com/danielhrisca/asammdf ![GitHub stars](https://img.shields.io/github/stars/danielhrisca/asammdf?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F12%2F02-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/danielhrisca/asammdf?style=flat)
 - https://asammdf.readthedocs.io/
 
 #### MDSplus
 階層的な実験／シミュレーションデータツリー。核融合研究に起源があり、sim と試験の相関に広く使われる。
 
 - https://mdsplus.org/
-- https://github.com/MDSplus/mdsplus ![GitHub stars](https://img.shields.io/github/stars/MDSplus/mdsplus?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F10%2F08-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/MDSplus/mdsplus?style=flat)
+- https://github.com/MDSplus/mdsplus ![GitHub stars](https://img.shields.io/github/stars/MDSplus/mdsplus?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F12%2F01-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/MDSplus/mdsplus?style=flat)
 
 #### openMDM / odsbox
 Eclipse ASAM ODS 計測データ管理（openMDM）；Python ODS REST ラッパ（odsbox）。
@@ -600,16 +610,16 @@ sim と試験信号の比較向けに、時間／空間／周波数の統一的�
 #### pyEMA / sdypy-EMA / pyOMA2 / OpenModal
 FRF からのモードパラメータ抽出（LSCF/LSFD）；SDyPy 後継；出力のみ OMA（SSI/FDD）；フル GUI の EMA スイート。
 
-- https://github.com/ladisk/pyEMA ![GitHub stars](https://img.shields.io/github/stars/ladisk/pyEMA?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F09%2F29-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/ladisk/pyEMA?style=flat)
-- https://github.com/sdypy/sdypy-EMA ![GitHub stars](https://img.shields.io/github/stars/sdypy/sdypy-EMA?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F09%2F29-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/sdypy/sdypy-EMA?style=flat)
+- https://github.com/ladisk/pyEMA ![GitHub stars](https://img.shields.io/github/stars/ladisk/pyEMA?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F11%2F26-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/ladisk/pyEMA?style=flat)
+- https://github.com/sdypy/sdypy-EMA ![GitHub stars](https://img.shields.io/github/stars/sdypy/sdypy-EMA?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F11%2F17-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/sdypy/sdypy-EMA?style=flat)
 - https://github.com/dagghe/pyOMA2 ![GitHub stars](https://img.shields.io/github/stars/dagghe/pyOMA2?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F09%2F22-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/dagghe/pyOMA2?style=flat)
 - https://www.openmodal.com/ — https://github.com/openmodal/OpenModal ![GitHub stars](https://img.shields.io/github/stars/openmodal/OpenModal?style=flat&label=%E2%AD%90) ![Last commit](https://img.shields.io/github/last-commit/openmodal/OpenModal?style=flat)
 
 #### pyFRF / pyUFF
 時間信号からの FRF 推定器（H1/H2/Hv）；CAT ↔ CAE 交換向け UFF Dataset 58/55/2411/2412 I/O。
 
-- https://github.com/ladisk/pyFRF ![GitHub stars](https://img.shields.io/github/stars/ladisk/pyFRF?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F10%2F02-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/ladisk/pyFRF?style=flat)
-- https://github.com/ladisk/pyuff ![GitHub stars](https://img.shields.io/github/stars/ladisk/pyuff?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F09%2F25-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/ladisk/pyuff?style=flat)
+- https://github.com/ladisk/pyFRF ![GitHub stars](https://img.shields.io/github/stars/ladisk/pyFRF?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F11%2F10-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/ladisk/pyFRF?style=flat)
+- https://github.com/ladisk/pyuff ![GitHub stars](https://img.shields.io/github/stars/ladisk/pyuff?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F11%2F27-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/ladisk/pyuff?style=flat)
 
 ### 相関指標とモデル更新
 
@@ -628,7 +638,7 @@ Sandia 構造ダイナミクス Python（MAC/COMAC、FRF、曲線フィット）
 #### Dakota / PyDynamic
 Sandia の最適化／UQ／モデル校正ツールキット；PTB/NPL の動的計測不確かさ伝播。
 
-- https://dakota.sandia.gov/ — https://github.com/snl-dakota/dakota ![GitHub stars](https://img.shields.io/github/stars/snl-dakota/dakota?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F05%2F14-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/snl-dakota/dakota?style=flat)
+- https://dakota.sandia.gov/ — https://github.com/snl-dakota/dakota ![GitHub stars](https://img.shields.io/github/stars/snl-dakota/dakota?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F11%2F17-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/snl-dakota/dakota?style=flat)
 - https://pydynamic.readthedocs.io/ — https://github.com/PTBresearch/PyDynamic ![GitHub stars](https://img.shields.io/github/stars/PTBresearch/PyDynamic?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2024%2F05%2F31-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/PTBresearch/PyDynamic?style=flat)
 
 ### ドメイン固有の検証
@@ -636,7 +646,7 @@ Sandia の最適化／UQ／モデル校正ツールキット；PTB/NPL の動的
 #### ROSS / OpenFAST / FEBio
 計測応答比較付きロータダイナミクス FEM（ROSS）；NLR（旧 NREL）風力タービンの空力・サーボ・弾性検証（OpenFAST）；生体力学 V&V（FEBio）。
 
-- https://ross.readthedocs.io/ — https://github.com/petrobras/ross ![GitHub stars](https://img.shields.io/github/stars/petrobras/ross?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F10%2F20-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/petrobras/ross?style=flat)
+- https://ross.readthedocs.io/ — https://github.com/petrobras/ross ![GitHub stars](https://img.shields.io/github/stars/petrobras/ross?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F11%2F24-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/petrobras/ross?style=flat)
 - https://openfast.readthedocs.io/ — https://github.com/OpenFAST/openfast ![GitHub stars](https://img.shields.io/github/stars/OpenFAST/openfast?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F03%2F12-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/OpenFAST/openfast?style=flat)
 - https://febio.org/ — https://github.com/febiosoftware/FEBio ![GitHub stars](https://img.shields.io/github/stars/febiosoftware/FEBio?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F08%2F04-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/febiosoftware/FEBio?style=flat)
 
@@ -702,9 +712,12 @@ LS-DYNA と Abaqus のシンタックスハイライト。
 
 [shvyac](https://github.com/shvyac) が管理しているキュレーションリストの一覧:
 
+- [awesome-ai-dev-tools](https://github.com/shvyac/awesome-ai-dev-tools) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-ai-dev-tools?style=flat&label=%E2%AD%90) ![GitHub forks](https://img.shields.io/github/forks/shvyac/awesome-ai-dev-tools?style=flat&label=%F0%9F%8D%B4)
 - [awesome-AI-Powered-Executive-Dashboards](https://github.com/shvyac/awesome-AI-Powered-Executive-Dashboards) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-AI-Powered-Executive-Dashboards?style=flat&label=%E2%AD%90) ![GitHub forks](https://img.shields.io/github/forks/shvyac/awesome-AI-Powered-Executive-Dashboards?style=flat&label=%F0%9F%8D%B4)
 - [awesome-ai-tool-for-mechanical-engineering](https://github.com/shvyac/awesome-ai-tool-for-mechanical-engineering) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-ai-tool-for-mechanical-engineering?style=flat&label=%E2%AD%90) ![GitHub forks](https://img.shields.io/github/forks/shvyac/awesome-ai-tool-for-mechanical-engineering?style=flat&label=%F0%9F%8D%B4)
 - [awesome-audio-softwares](https://github.com/shvyac/awesome-audio-softwares) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-audio-softwares?style=flat&label=%E2%AD%90) ![GitHub forks](https://img.shields.io/github/forks/shvyac/awesome-audio-softwares?style=flat&label=%F0%9F%8D%B4)
+- [awesome-automotive-cae](https://github.com/shvyac/awesome-automotive-cae) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-automotive-cae?style=flat&label=%E2%AD%90) ![GitHub forks](https://img.shields.io/github/forks/shvyac/awesome-automotive-cae?style=flat&label=%F0%9F%8D%B4)
+- [awesome-automotive-todo-mcp](https://github.com/shvyac/awesome-automotive-todo-mcp) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-automotive-todo-mcp?style=flat&label=%E2%AD%90) ![GitHub forks](https://img.shields.io/github/forks/shvyac/awesome-automotive-todo-mcp?style=flat&label=%F0%9F%8D%B4)
 - [awesome-azure-ai-dynamics365-security](https://github.com/shvyac/awesome-azure-ai-dynamics365-security) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-azure-ai-dynamics365-security?style=flat&label=%E2%AD%90) ![GitHub forks](https://img.shields.io/github/forks/shvyac/awesome-azure-ai-dynamics365-security?style=flat&label=%F0%9F%8D%B4)
 - [awesome-ballroom-dance](https://github.com/shvyac/awesome-ballroom-dance) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-ballroom-dance?style=flat&label=%E2%AD%90) ![GitHub forks](https://img.shields.io/github/forks/shvyac/awesome-ballroom-dance?style=flat&label=%F0%9F%8D%B4)
 - [awesome-cad-cae](https://github.com/shvyac/awesome-cad-cae) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-cad-cae?style=flat&label=%E2%AD%90) ![GitHub forks](https://img.shields.io/github/forks/shvyac/awesome-cad-cae?style=flat&label=%F0%9F%8D%B4)
@@ -717,11 +730,14 @@ LS-DYNA と Abaqus のシンタックスハイライト。
 - [awesome-local-llm](https://github.com/shvyac/awesome-local-llm) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-local-llm?style=flat&label=%E2%AD%90) ![GitHub forks](https://img.shields.io/github/forks/shvyac/awesome-local-llm?style=flat&label=%F0%9F%8D%B4)
 - [awesome-m5stack-arduino](https://github.com/shvyac/awesome-m5stack-arduino) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-m5stack-arduino?style=flat&label=%E2%AD%90) ![GitHub forks](https://img.shields.io/github/forks/shvyac/awesome-m5stack-arduino?style=flat&label=%F0%9F%8D%B4)
 - [awesome-map-gis](https://github.com/shvyac/awesome-map-gis) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-map-gis?style=flat&label=%E2%AD%90) ![GitHub forks](https://img.shields.io/github/forks/shvyac/awesome-map-gis?style=flat&label=%F0%9F%8D%B4)
+- [awesome-mcp-ai](https://github.com/shvyac/awesome-mcp-ai) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-mcp-ai?style=flat&label=%E2%AD%90) ![GitHub forks](https://img.shields.io/github/forks/shvyac/awesome-mcp-ai?style=flat&label=%F0%9F%8D%B4)
 - [awesome-meshless-cae](https://github.com/shvyac/awesome-meshless-cae) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-meshless-cae?style=flat&label=%E2%AD%90) ![GitHub forks](https://img.shields.io/github/forks/shvyac/awesome-meshless-cae?style=flat&label=%F0%9F%8D%B4)
 - [awesome-online-services](https://github.com/shvyac/awesome-online-services) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-online-services?style=flat&label=%E2%AD%90) ![GitHub forks](https://img.shields.io/github/forks/shvyac/awesome-online-services?style=flat&label=%F0%9F%8D%B4)
 - [awesome-open-source-solvers](https://github.com/shvyac/awesome-open-source-solvers) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-open-source-solvers?style=flat&label=%E2%AD%90) ![GitHub forks](https://img.shields.io/github/forks/shvyac/awesome-open-source-solvers?style=flat&label=%F0%9F%8D%B4)
 - [awesome-osint-ai](https://github.com/shvyac/awesome-osint-ai) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-osint-ai?style=flat&label=%E2%AD%90) ![GitHub forks](https://img.shields.io/github/forks/shvyac/awesome-osint-ai?style=flat&label=%F0%9F%8D%B4)
 - [awesome-physical-ai-kaizen](https://github.com/shvyac/awesome-physical-ai-kaizen) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-physical-ai-kaizen?style=flat&label=%E2%AD%90) ![GitHub forks](https://img.shields.io/github/forks/shvyac/awesome-physical-ai-kaizen?style=flat&label=%F0%9F%8D%B4)
+- [awesome-quantum](https://github.com/shvyac/awesome-quantum) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-quantum?style=flat&label=%E2%AD%90) ![GitHub forks](https://img.shields.io/github/forks/shvyac/awesome-quantum?style=flat&label=%F0%9F%8D%B4)
 - [awesome-redmine-ai](https://github.com/shvyac/awesome-redmine-ai) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-redmine-ai?style=flat&label=%E2%AD%90) ![GitHub forks](https://img.shields.io/github/forks/shvyac/awesome-redmine-ai?style=flat&label=%F0%9F%8D%B4)
 - [awesome-requirements-system-ai](https://github.com/shvyac/awesome-requirements-system-ai) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-requirements-system-ai?style=flat&label=%E2%AD%90) ![GitHub forks](https://img.shields.io/github/forks/shvyac/awesome-requirements-system-ai?style=flat&label=%F0%9F%8D%B4)
 - [awesome-trading-stock](https://github.com/shvyac/awesome-trading-stock) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-trading-stock?style=flat&label=%E2%AD%90) ![GitHub forks](https://img.shields.io/github/forks/shvyac/awesome-trading-stock?style=flat&label=%F0%9F%8D%B4)
+- [awesome-web-app-design](https://github.com/shvyac/awesome-web-app-design) ![GitHub stars](https://img.shields.io/github/stars/shvyac/awesome-web-app-design?style=flat&label=%E2%AD%90) ![GitHub forks](https://img.shields.io/github/forks/shvyac/awesome-web-app-design?style=flat&label=%F0%9F%8D%B4)
