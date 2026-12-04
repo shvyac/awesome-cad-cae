@@ -74,6 +74,12 @@ Rust-based 2D/3D CAD with native DWG/DXF read/write and GPU-accelerated renderin
 
 - https://github.com/HakanSeven12/OpenCADStudio ![GitHub stars](https://img.shields.io/github/stars/HakanSeven12/OpenCADStudio?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F11%2F29-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/HakanSeven12/OpenCADStudio?style=flat)
 
+### SolidCraft
+Open-source parametric 3D CAD in pure Rust — sketch, constrain and extrude with a feature timeline that rebuilds when a parameter changes. Runs on desktop and in the browser (WebAssembly), reads/writes STEP, has a plugin ecosystem, and exposes a built-in MCP server (`solidcraft-cli mcp`) so AI agents can model with it.
+
+- https://solidcraft.io/ — https://docs.solidcraft.io/
+- https://github.com/tangency-labs/solidcraft ![New](https://img.shields.io/badge/-NEW-red?style=flat) ![GitHub stars](https://img.shields.io/github/stars/tangency-labs/solidcraft?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F12%2F02-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/tangency-labs/solidcraft?style=flat)
+
 ### MitCad
 Open-source (MIT) parametric desktop CAD for Windows, Linux and macOS — sketch constraints, a feature timeline, assemblies with joints, 3D-print slicer hand-off, a built-in MCP server, and import of FreeCAD, Fusion 360 (.f3d), Inventor (.ipt), DWG, IFC and Rhino files with their history.
 

@@ -72,6 +72,12 @@ DWG/DXF のネイティブ読み書きと GPU 加速描画を備えた Rust 製 
 
 - https://github.com/HakanSeven12/OpenCADStudio ![GitHub stars](https://img.shields.io/github/stars/HakanSeven12/OpenCADStudio?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F11%2F29-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/HakanSeven12/OpenCADStudio?style=flat)
 
+### SolidCraft
+純 Rust 製のオープンソース・パラメトリック 3D CAD。スケッチ・拘束・押し出しを行い、パラメータを変えるとフィーチャータイムラインが再構築される。デスクトップとブラウザ（WebAssembly）で動作し、STEP の入出力、プラグインのエコシステム、AI エージェントから操作できる組み込み MCP サーバー（`solidcraft-cli mcp`）を備える。
+
+- https://solidcraft.io/ — https://docs.solidcraft.io/
+- https://github.com/tangency-labs/solidcraft ![New](https://img.shields.io/badge/-NEW-red?style=flat) ![GitHub stars](https://img.shields.io/github/stars/tangency-labs/solidcraft?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F12%2F02-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/tangency-labs/solidcraft?style=flat)
+
 ### MitCad
 Windows / Linux / macOS 向けのオープンソース（MIT）パラメトリックデスクトップ CAD。拘束スケッチ、フィーチャタイムライン、ジョイント付きアセンブリ、3D プリント用スライサー連携、内蔵 MCP サーバを備え、FreeCAD・Fusion 360（.f3d）・Inventor（.ipt）・DWG・IFC・Rhino ファイルを履歴付きで読み込める。
 
