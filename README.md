@@ -201,6 +201,7 @@ Legacy surface/wireframe exchange (still common in older pipelines). Prefer STEP
 
 ### DWG / DXF in the browser
 - https://github.com/mlightcad/cad-viewer ![GitHub stars](https://img.shields.io/github/stars/mlightcad/cad-viewer?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F12%2F03-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/mlightcad/cad-viewer?style=flat) — fully client-side DXF/DWG viewer and editor (Three.js/WebGL, no backend)
+- https://github.com/truedraftcad/truedraft-cad ![GitHub stars](https://img.shields.io/github/stars/truedraftcad/truedraft-cad?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F12%2F04-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/truedraftcad/truedraft-cad?style=flat) — open-source (AGPL-3.0) browser 2D/3D architectural floor plan CAD with layered AutoCAD R12 DXF import/export, vector PDF blueprints, and watertight FDM STL export (https://www.truedraftcad.com/)
 
 ### UFF / MDF (test ↔ CAE)
 - UFF Dataset 58/55 — modal/FRF interchange (see pyUFF under TAC)
