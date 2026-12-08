@@ -692,6 +692,7 @@ Intro paths and durable references (prefer official docs over random tutorials).
 5. **Post** — ParaView
 
 ### Docs & community
+- [SolidCraft documentation](https://docs.solidcraft.io/) and [SolidCraft Guide](https://solidcraftguide.com/) — official command reference and an independent guide to installation, supported modeling features, and connecting an AI agent via MCP.
 - https://wiki.freecad.org/ — FreeCAD documentation
 - https://www.dhondt.de/ — CalculiX manuals
 - https://www.openfoam.com/documentation/overview — OpenFOAM docs
