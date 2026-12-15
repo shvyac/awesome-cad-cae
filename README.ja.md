@@ -78,6 +78,11 @@ DWG/DXF のネイティブ読み書きと GPU 加速描画を備えた Rust 製 
 - https://solidcraft.io/ — https://docs.solidcraft.io/
 - https://github.com/tangency-labs/solidcraft ![New](https://img.shields.io/badge/-NEW-red?style=flat) ![GitHub stars](https://img.shields.io/github/stars/tangency-labs/solidcraft?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F12%2F02-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/tangency-labs/solidcraft?style=flat)
 
+### openSolid
+macOS・Windows・Linux 向けのパラメトリック CAD の試作版。スケッチから部品を作成し、フィーチャーツリーを編集して図面を生成できる。内蔵 MCP サーバーと Python SDK による自動化に対応し、STEP・IGES の入出力には OCCT を使用する。
+
+- https://github.com/winterlzd/openSolid ![GitHub stars](https://img.shields.io/github/stars/winterlzd/openSolid?style=flat&label=%E2%AD%90) ![Last commit](https://img.shields.io/github/last-commit/winterlzd/openSolid?style=flat)
+
 ### MitCad
 Windows / Linux / macOS 向けのオープンソース（MIT）パラメトリックデスクトップ CAD。拘束スケッチ、フィーチャタイムライン、ジョイント付きアセンブリ、3D プリント用スライサー連携、内蔵 MCP サーバを備え、FreeCAD・Fusion 360（.f3d）・Inventor（.ipt）・DWG・IFC・Rhino ファイルを履歴付きで読み込める。
 
