@@ -100,6 +100,11 @@ Niche or experimental CAD: LEGO CAD, Blender constraint sketcher, browser CAD, R
 - https://www.fornjot.app/ — https://github.com/hannobraun/fornjot ![GitHub stars](https://img.shields.io/github/stars/hannobraun/fornjot?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2024%2F03%2F21-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/hannobraun/fornjot?style=flat) (archived)
 - https://github.com/OpenEngineeringSoftware/LoriCAD ![GitHub stars](https://img.shields.io/github/stars/OpenEngineeringSoftware/LoriCAD?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F12%2F01-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/OpenEngineeringSoftware/LoriCAD?style=flat)
 
+### CADground
+Open-source (GPL-3.0-only) local browser workspace for inspecting real-world scans and reconstructing editable CAD. Agents navigate a virtual camera, take measurements and edit geometry through MCP; exports STEP, STL and GLB.
+
+- https://github.com/flatlogic/cadground ![GitHub stars](https://img.shields.io/github/stars/flatlogic/cadground?style=flat&label=%E2%AD%90) ![Last commit](https://img.shields.io/github/last-commit/flatlogic/cadground?style=flat)
+
 ### CodeToCAD
 Python scripting framework aimed at driving CAD/FEA tools from one API surface.
 
