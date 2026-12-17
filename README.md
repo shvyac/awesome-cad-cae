@@ -371,6 +371,12 @@ PDE/FEM platforms with strong Python (or DSL) interfaces for research and custom
 - https://freefem.org/ — https://github.com/FreeFem/FreeFem-sources ![GitHub stars](https://img.shields.io/github/stars/FreeFem/FreeFem-sources?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F07%2F13-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/FreeFem/FreeFem-sources?style=flat)
 - https://sfepy.org/
 
+### AgentFEM
+Open-source finite element workflows built on FEniCSx. Engineers and AI agents can edit and run the same Python model, including materials, contact and loading stages.
+
+- https://github.com/haoming-luo/agentfem ![GitHub stars](https://img.shields.io/github/stars/haoming-luo/agentfem?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F12%2F16-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/haoming-luo/agentfem?style=flat)
+- https://lab.haoming-luo.com/springback/ — NUMISHEET ’93 draw-bend and springback replay with downloadable project
+
 ### deal.II / MFEM / MOOSE / libMesh
 Large-scale C++ FEM libraries (HPC, adaptive mesh, multiphysics).
 
