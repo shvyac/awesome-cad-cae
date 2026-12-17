@@ -369,6 +369,12 @@ Abaqus 風のオープンソース 3D 構造 FEM（ccx/cgx）。PrePoMax は現�
 - https://freefem.org/ — https://github.com/FreeFem/FreeFem-sources ![GitHub stars](https://img.shields.io/github/stars/FreeFem/FreeFem-sources?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F07%2F13-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/FreeFem/FreeFem-sources?style=flat)
 - https://sfepy.org/
 
+### AgentFEM
+FEniCSx を使ったオープンソースの有限要素解析環境。材料、接触条件、荷重履歴を Python で記述し、人と AI エージェントが同じ解析モデルを編集・実行できます。
+
+- https://github.com/haoming-luo/agentfem ![GitHub stars](https://img.shields.io/github/stars/haoming-luo/agentfem?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F12%2F16-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/haoming-luo/agentfem?style=flat)
+- https://lab.haoming-luo.com/springback/ — NUMISHEET ’93 の曲げ加工とスプリングバックの解析結果をブラウザで再生
+
 ### deal.II / MFEM / MOOSE / libMesh
 大規模 C++ FEM ライブラリ（HPC、適応メッシュ、マルチフィジックス）。
 
