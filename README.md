@@ -393,6 +393,12 @@ Open FEM for large-scale nonlinear structures (FrontISTR), Nastran-like analysis
 - https://github.com/xcfem/xc ![GitHub stars](https://img.shields.io/github/stars/xcfem/xc?style=flat&label=%E2%AD%90) ![Last commit](https://img.shields.io/github/last-commit/xcfem/xc?style=flat)
 - https://www.gomafem.com/ — https://github.com/goma/goma ![GitHub stars](https://img.shields.io/github/stars/goma/goma?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F06%2F05-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/goma/goma?style=flat)
 
+### Ratchet
+Free, open-source local MCP server for mechanical FEA on single parts (STEP in, safety factor, stress pictures and report out); GPL-3.0-or-later. Runs on the user's own PC; the user's AI assistant drives CalculiX, Gmsh and build123d over MCP.
+
+- https://github.com/ratchet-design/ratchet ![GitHub stars](https://img.shields.io/github/stars/ratchet-design/ratchet?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F12%2F17-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/ratchet-design/ratchet?style=flat)
+- https://ratchetdesign.com/
+
 ### Lightweight Python FEA
 Teaching and 2D structural scripts.
 

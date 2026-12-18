@@ -391,6 +391,12 @@ Abaqus 風のオープンソース 3D 構造 FEM（ccx/cgx）。PrePoMax は現�
 - https://github.com/xcfem/xc ![GitHub stars](https://img.shields.io/github/stars/xcfem/xc?style=flat&label=%E2%AD%90) ![Last commit](https://img.shields.io/github/last-commit/xcfem/xc?style=flat)
 - https://www.gomafem.com/ — https://github.com/goma/goma ![GitHub stars](https://img.shields.io/github/stars/goma/goma?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F06%2F05-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/goma/goma?style=flat)
 
+### Ratchet
+単一パーツの力学 FEA を行う、無料のオープンソース ローカル MCP サーバー（STEP を入力すると安全率、応力画像、レポートを出力）。GPL-3.0-or-later。ユーザー自身の PC 上で、ユーザー自身の AI が MCP 経由で CalculiX、Gmsh、build123d を操作します。
+
+- https://github.com/ratchet-design/ratchet ![GitHub stars](https://img.shields.io/github/stars/ratchet-design/ratchet?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F12%2F17-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/ratchet-design/ratchet?style=flat)
+- https://ratchetdesign.com/
+
 ### 軽量 Python FEA
 教育用および 2D 構造スクリプト。
 
