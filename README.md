@@ -80,6 +80,11 @@ Open-source parametric 3D CAD in pure Rust — sketch, constrain and extrude wit
 - https://solidcraft.io/ — https://docs.solidcraft.io/
 - https://github.com/tangency-labs/solidcraft ![New](https://img.shields.io/badge/-NEW-red?style=flat) ![GitHub stars](https://img.shields.io/github/stars/tangency-labs/solidcraft?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F12%2F02-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/tangency-labs/solidcraft?style=flat)
 
+### openSolid
+Desktop parametric CAD prototype for macOS, Windows and Linux. Build parts from sketches, edit the feature tree and generate engineering drawings. A built-in MCP server and Python SDK support automation, and OCCT handles STEP and IGES exchange.
+
+- https://github.com/winterlzd/openSolid ![GitHub stars](https://img.shields.io/github/stars/winterlzd/openSolid?style=flat&label=%E2%AD%90) ![Last commit](https://img.shields.io/github/last-commit/winterlzd/openSolid?style=flat)
+
 ### MitCad
 Open-source (MIT) parametric desktop CAD for Windows, Linux and macOS — sketch constraints, a feature timeline, assemblies with joints, 3D-print slicer hand-off, a built-in MCP server, and import of FreeCAD, Fusion 360 (.f3d), Inventor (.ipt), DWG, IFC and Rhino files with their history.
 
