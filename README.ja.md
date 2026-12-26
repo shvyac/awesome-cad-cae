@@ -127,6 +127,12 @@ AI コーディングエージェント（Claude Code、Codex、Cursor、Gemini�
 - https://www.texttocad.dev/
 - https://github.com/earthtojake/text-to-cad ![GitHub stars](https://img.shields.io/github/stars/earthtojake/text-to-cad?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F12%2F02-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/earthtojake/text-to-cad?style=flat) ![Last commit](https://img.shields.io/github/last-commit/earthtojake/text-to-cad?style=flat)
 
+### itwalks
+小型の歩行ロボットを設計する AI コーディングエージェント向けの MIT ライセンスのスキル。3D プリントできる四足ロボット一式を、1 つのパラメトリックな Python モデル（ソリッド演算は Manifold）として収録。寸法を変えると、関節可動域全体での干渉、組立経路、部品強度（有限要素法）を確認し、MuJoCo で歩容を探索して、STL、URDF、MJCF、部品表、組立手順書を出力する。
+
+- https://abdumutalipabay0.github.io/itwalks/
+- https://github.com/abdumutalipabay0/itwalks ![GitHub stars](https://img.shields.io/github/stars/abdumutalipabay0/itwalks?style=flat&label=%E2%AD%90) ![Last commit](https://img.shields.io/github/last-commit/abdumutalipabay0/itwalks?style=flat)
+
 ### 商用 CAD（参考）
 広く使われる商用 MCAD。相互運用の文脈（STEP 交換、学習資料）に有用。
 

@@ -134,6 +134,12 @@ MIT-licensed CAD skill/plugin library for AI coding agents (Claude Code, Codex, 
 - https://www.texttocad.dev/
 - https://github.com/earthtojake/text-to-cad ![GitHub stars](https://img.shields.io/github/stars/earthtojake/text-to-cad?style=flat&label=%E2%AD%90) ![Release date](https://img.shields.io/badge/release-2026%2F12%2F02-blue?style=flat) ![Last commit](https://img.shields.io/github/last-commit/earthtojake/text-to-cad?style=flat) ![Last commit](https://img.shields.io/github/last-commit/earthtojake/text-to-cad?style=flat)
 
+### itwalks
+MIT-licensed skill for AI coding agents that design small legged robots, with a complete 3D-printable robot dog as one parametric Python model (solids by Manifold). After a change it checks collisions over the joint travel, assembly paths and part strength (finite elements), searches the gait in MuJoCo, and writes STL, URDF, MJCF, parts list and build guide.
+
+- https://abdumutalipabay0.github.io/itwalks/
+- https://github.com/abdumutalipabay0/itwalks ![GitHub stars](https://img.shields.io/github/stars/abdumutalipabay0/itwalks?style=flat&label=%E2%AD%90) ![Last commit](https://img.shields.io/github/last-commit/abdumutalipabay0/itwalks?style=flat)
+
 ### Commercial CAD (reference)
 Widely used commercial MCAD; useful for interoperability context (STEP exchange, learning materials).
 
