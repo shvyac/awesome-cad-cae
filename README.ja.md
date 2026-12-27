@@ -18,6 +18,7 @@
 - [最適化と実験計画法（DOE）](#最適化と実験計画法doe)
 - [MBD](#mbd)
 - [試験と解析の相関（TAC）](#試験と解析の相関tac)
+- [CAM / CNC](#cam--cnc)
 - [エディタとシンタックスハイライト](#エディタとシンタックスハイライト)
 - [学習と規格](#学習と規格)
 - [関連リスト](#関連リスト)
@@ -159,7 +160,7 @@ OCCT 上の Python パラメトリック CAD — 流暢な API、STEP/STL/AMF/3M
 コンテキストマネージャ（`with`）API を持つ OCCT 上の Python BREP モデリング。CadQuery の進化系と評されることが多い。
 
 - https://build123d.readthedocs.io/
-- https://github.com/gumyr/build123d ![](https://shvyac.github.io/b/gumyr/build123d.svg)
+- https://github.com/build123d/build123d ![](https://shvyac.github.io/b/build123d/build123d.svg)
 
 ### pythonocc / OCP
 OCCT への Python バインディング（CadQuery／build123d が使うのは OCP）。
@@ -177,6 +178,13 @@ OCCT への Python バインディング（CadQuery／build123d が使うのは 
 RICOS（日本）による Rust 製 B-Rep CAD カーネル。NURBS / トポロジー / メッシュ化 / WebGPU 描画をモジュール単位で提供。
 
 - https://github.com/ricosjp/truck ![](https://shvyac.github.io/b/ricosjp/truck.svg)
+
+### 歯車設計（FreeCAD Gears / py_gearworks / cq_gears）
+パラメトリックな歯車生成ツール。インボリュート、サイクロイド、かさ歯車、ウォーム、タイミングギアに対応する FreeCAD ワークベンチ（FreeCAD Gears）、build123d で正確な歯車と歯車対を作る py_gearworks、CadQuery で平・はすば・かさ歯車、ラック、遊星歯車を作る cq_gears（2024 年 12 月以降更新なし）。
+
+- https://github.com/looooo/freecad.gears ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/looooo/freecad.gears.svg)
+- https://github.com/GarryBGoode/py_gearworks ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/GarryBGoode/py_gearworks.svg)
+- https://github.com/meadiode/cq_gears ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/meadiode/cq_gears.svg)
 
 ---
 
@@ -672,6 +680,32 @@ Sandia の最適化／UQ／モデル校正ツールキット；PTB/NPL の動的
 - https://ross.readthedocs.io/ — https://github.com/petrobras/ross ![](https://shvyac.github.io/b/petrobras/ross.svg)
 - https://openfast.readthedocs.io/ — https://github.com/OpenFAST/openfast ![](https://shvyac.github.io/b/OpenFAST/openfast.svg)
 - https://febio.org/ — https://github.com/febiosoftware/FEBio ![](https://shvyac.github.io/b/febiosoftware/FEBio.svg)
+
+---
+
+## CAM / CNC
+
+CAD モデルから加工までをつなぐ、ツールパス生成と工作機械の制御。
+
+### OpenCAMLib
+3D ミーリングのツールパス生成向け CAM アルゴリズムの C++ ライブラリ。
+
+- https://github.com/aewallin/opencamlib ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/aewallin/opencamlib.svg)
+
+### Kiri:Moto（Grid.Space）
+3D プリント、CNC 切削、レーザー加工に対応するブラウザベースのスライサー／CAM。メッシュ編集の Mesh:Tool とともに grid-apps リポジトリで開発。
+
+- https://github.com/GridSpace/grid-apps ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/GridSpace/grid-apps.svg)
+
+### LinuxCNC
+CNC 工作機械用のオープンソース制御ソフト。フライス盤、旋盤、プラズマ／レーザー切断機、ロボットアーム、ヘキサポッドなどに対応。
+
+- https://github.com/LinuxCNC/linuxcnc ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/LinuxCNC/linuxcnc.svg)
+
+### Universal G-Code Sender
+Java 製のクロスプラットフォーム G-code 送信・可視化ツール。GRBL、TinyG、g2core、Smoothieware に対応。
+
+- https://universalgcodesender.com/ — https://github.com/winder/Universal-G-Code-Sender ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/winder/Universal-G-Code-Sender.svg)
 
 ---
 

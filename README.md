@@ -20,6 +20,7 @@ Useful CAD / CAE resources — mechanical design, simulation, EDA, formats, and 
 - [Optimization & DOE](#optimization--doe)
 - [MBD](#mbd)
 - [Test-Analysis Correlation (TAC)](#test-analysis-correlation-tac)
+- [CAM / CNC](#cam--cnc)
 - [Editors & syntax highlighting](#editors--syntax-highlighting)
 - [Learning & standards](#learning--standards)
 - [Related lists](#related-lists)
@@ -166,7 +167,7 @@ Python parametric CAD on OCCT — fluent API, STEP/STL/AMF/3MF export, CQGI for 
 Python BREP modeling on OCCT with context-manager (`with`) API; often described as a CadQuery evolution.
 
 - https://build123d.readthedocs.io/
-- https://github.com/gumyr/build123d ![](https://shvyac.github.io/b/gumyr/build123d.svg)
+- https://github.com/build123d/build123d ![](https://shvyac.github.io/b/build123d/build123d.svg)
 
 ### pythonocc / OCP
 Python bindings to OCCT (OCP is what CadQuery/build123d use).
@@ -184,6 +185,13 @@ Robust triangle-mesh geometry library with fast, guaranteed-manifold booleans �
 Rust B-Rep CAD kernel by RICOS (Japan) — modular crates for NURBS geometry, topology, meshing, and WebGPU rendering.
 
 - https://github.com/ricosjp/truck ![](https://shvyac.github.io/b/ricosjp/truck.svg)
+
+### Gear design (FreeCAD Gears / py_gearworks / cq_gears)
+Parametric gear generators: a FreeCAD workbench for involute, cycloid, bevel, worm and timing gears (FreeCAD Gears), accurate gears and gear pairs on build123d (py_gearworks), and spur / helical / bevel gears, racks and planetary gearsets on CadQuery (cq_gears; no updates since December 2024).
+
+- https://github.com/looooo/freecad.gears ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/looooo/freecad.gears.svg)
+- https://github.com/GarryBGoode/py_gearworks ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/GarryBGoode/py_gearworks.svg)
+- https://github.com/meadiode/cq_gears ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/meadiode/cq_gears.svg)
 
 ---
 
@@ -681,6 +689,32 @@ Rotordynamics FEM with measured-response comparison (ROSS); NLR (formerly NREL) 
 - https://ross.readthedocs.io/ — https://github.com/petrobras/ross ![](https://shvyac.github.io/b/petrobras/ross.svg)
 - https://openfast.readthedocs.io/ — https://github.com/OpenFAST/openfast ![](https://shvyac.github.io/b/OpenFAST/openfast.svg)
 - https://febio.org/ — https://github.com/febiosoftware/FEBio ![](https://shvyac.github.io/b/febiosoftware/FEBio.svg)
+
+---
+
+## CAM / CNC
+
+Toolpath generation and machine control, from CAD model to machined part.
+
+### OpenCAMLib
+C++ library of computer-aided manufacturing algorithms for 3D milling toolpaths.
+
+- https://github.com/aewallin/opencamlib ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/aewallin/opencamlib.svg)
+
+### Kiri:Moto (Grid.Space)
+Browser-based slicer and CAM for 3D printing, CNC milling and laser cutting; developed in the grid-apps repository together with the Mesh:Tool mesh editor.
+
+- https://github.com/GridSpace/grid-apps ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/GridSpace/grid-apps.svg)
+
+### LinuxCNC
+Open-source control software for CNC machines: milling machines, lathes, plasma and laser cutters, robot arms, hexapods and more.
+
+- https://github.com/LinuxCNC/linuxcnc ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/LinuxCNC/linuxcnc.svg)
+
+### Universal G-Code Sender
+Java-based cross-platform G-code sender with visualization, for GRBL, TinyG, g2core and Smoothieware controllers.
+
+- https://universalgcodesender.com/ — https://github.com/winder/Universal-G-Code-Sender ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/winder/Universal-G-Code-Sender.svg)
 
 ---
 
