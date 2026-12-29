@@ -135,6 +135,12 @@ MIT-licensed CAD skill/plugin library for AI coding agents (Claude Code, Codex, 
 - https://www.texttocad.dev/
 - https://github.com/earthtojake/text-to-cad ![](https://shvyac.github.io/b/earthtojake/text-to-cad.svg)
 
+### outprinted
+AGPL-3.0 local-first parametric CAD desktop app and MCP server for 3D printing (macOS, Windows, Linux). Coding agents (Claude Code, Codex, Cursor, Antigravity, opencode) write editable `build123d` (OCCT) Python scripts with range-tested sliders, C++ printability and hardware-collision checks, local MuJoCo physics and linear-elastic FEA (Labs beta), phone QR caliper measuring sheets, embedded OrcaSlicer slicing, STEP/3MF/STL/GLB/SVG export, and direct Bambu Lab printing.
+
+- https://outprinted.com
+- https://github.com/outprinted/outprinted
+
 ### Commercial CAD (reference)
 Widely used commercial MCAD; useful for interoperability context (STEP exchange, learning materials).
 
