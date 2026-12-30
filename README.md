@@ -141,6 +141,12 @@ AGPL-3.0 local-first parametric CAD desktop app and MCP server for 3D printing (
 - https://outprinted.com
 - https://github.com/outprinted/outprinted
 
+### itwalks
+MIT-licensed skill for AI coding agents that design small legged robots, with a complete 3D-printable robot dog as one parametric Python model (solids by Manifold). After a change it checks collisions over the joint travel, assembly paths and part strength (finite elements), searches the gait in MuJoCo, and writes STL, URDF, MJCF, parts list and build guide.
+
+- https://abdumutalipabay0.github.io/itwalks/
+- https://github.com/abdumutalipabay0/itwalks ![GitHub stars](https://img.shields.io/github/stars/abdumutalipabay0/itwalks?style=flat&label=%E2%AD%90) ![Last commit](https://img.shields.io/github/last-commit/abdumutalipabay0/itwalks?style=flat)
+
 ### Commercial CAD (reference)
 Widely used commercial MCAD; useful for interoperability context (STEP exchange, learning materials).
 
