@@ -136,16 +136,16 @@ MIT-licensed CAD skill/plugin library for AI coding agents (Claude Code, Codex, 
 - https://github.com/earthtojake/text-to-cad ![](https://shvyac.github.io/b/earthtojake/text-to-cad.svg)
 
 ### outprinted
-AGPL-3.0 local-first parametric CAD desktop app and MCP server for 3D printing (macOS, Windows, Linux). Coding agents (Claude Code, Codex, Cursor, Antigravity, opencode) write editable `build123d` (OCCT) Python scripts with range-tested sliders, C++ printability and hardware-collision checks, local MuJoCo physics and linear-elastic FEA (Labs beta), phone QR caliper measuring sheets, embedded OrcaSlicer slicing, STEP/3MF/STL/GLB/SVG export, and direct Bambu Lab printing.
+AGPL-3.0 local-first parametric CAD desktop app and MCP server for 3D printing (macOS, Windows, Linux). Coding agents write editable `build123d` (OCCT) Python scripts; features include printability checks, local MuJoCo physics and linear-elastic FEA (Labs beta), OrcaSlicer slicing, and STEP / STL / 3MF / GLB export.
 
 - https://outprinted.com
-- https://github.com/outprinted/outprinted
+- https://github.com/outprinted/outprinted ![](https://shvyac.github.io/b/outprinted/outprinted.svg)
 
 ### itwalks
 MIT-licensed skill for AI coding agents that design small legged robots, with a complete 3D-printable robot dog as one parametric Python model (solids by Manifold). After a change it checks collisions over the joint travel, assembly paths and part strength (finite elements), searches the gait in MuJoCo, and writes STL, URDF, MJCF, parts list and build guide.
 
 - https://abdumutalipabay0.github.io/itwalks/
-- https://github.com/abdumutalipabay0/itwalks ![GitHub stars](https://img.shields.io/github/stars/abdumutalipabay0/itwalks?style=flat&label=%E2%AD%90) ![Last commit](https://img.shields.io/github/last-commit/abdumutalipabay0/itwalks?style=flat)
+- https://github.com/abdumutalipabay0/itwalks ![](https://shvyac.github.io/b/abdumutalipabay0/itwalks.svg)
 
 ### Commercial CAD (reference)
 Widely used commercial MCAD; useful for interoperability context (STEP exchange, learning materials).
