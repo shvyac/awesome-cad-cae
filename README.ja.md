@@ -148,6 +148,7 @@ AI コーディングエージェント（Claude Code、Codex、Cursor、Gemini�
 - https://www.onshape.com/ — Onshape（ブラウザネイティブ）
 - https://www.ptc.com/en/products/creo — Creo
 - https://www.siemens.com/global/en/products/software/nx.html — Siemens NX
+- https://www.cadprops.com/desktop/ — CADProps Viewer（Windows 用ビューア・B-Rep 計測ツール。SLDPRT/SLDASM、CATPart/CATProduct、NX、Creo、Inventor、Solid Edge、STEP、IGES、STL、DXF、G-code に対応）
 
 ---
 
