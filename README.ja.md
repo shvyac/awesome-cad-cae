@@ -515,9 +515,10 @@ Beta CAE スイートをスクリプト化する Python ユーティリティ（
 - https://github.com/spacether/pycalculix ![](https://shvyac.github.io/b/spacether/pycalculix.svg) — アーカイブ済み
 
 ### メッシュ変換
-有限要素メッシュファイルを複数形式間で変換（FEconv）。
+有限要素メッシュファイルを複数形式間で変換（FEconv）。対応する有限要素メッシュと解析結果を検証し、CAE 形式間で転送（caexfer）。
 
 - https://github.com/victorsndvg/FEconv ![](https://shvyac.github.io/b/victorsndvg/FEconv.svg)
+- https://github.com/cmccomb/caexfer ![](https://shvyac.github.io/b/cmccomb/caexfer.svg)
 
 ### Abaqus ユーザーサブルーチン
 UMAT / UEL ユーザーサブルーチンの集まりと、Abaqus と Intel Fortran 環境の設定ガイド。
