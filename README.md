@@ -147,6 +147,11 @@ MIT-licensed skill for AI coding agents that design small legged robots, with a 
 - https://abdumutalipabay0.github.io/itwalks/
 - https://github.com/abdumutalipabay0/itwalks ![](https://shvyac.github.io/b/abdumutalipabay0/itwalks.svg)
 
+### DESIGN:OS 3D Blender
+Free, source-available (PolyForm Shield 1.0.0) MCP server and skill for AI coding agents to model, render and check mechanical parts in Blender 5.2. Exports STL and glTF.
+
+- https://github.com/jangtrinh/design-os-3d-blender
+
 ### Commercial CAD (reference)
 Widely used commercial MCAD; useful for interoperability context (STEP exchange, learning materials).
 
