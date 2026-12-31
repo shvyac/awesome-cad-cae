@@ -140,6 +140,11 @@ AI コーディングエージェント（Claude Code、Codex、Cursor、Gemini�
 - https://abdumutalipabay0.github.io/itwalks/
 - https://github.com/abdumutalipabay0/itwalks ![](https://shvyac.github.io/b/abdumutalipabay0/itwalks.svg)
 
+### DESIGN:OS 3D Blender
+AI コーディングエージェントが Blender 5.2 で機械部品をモデリング、レンダリング、検査するための無料の MCP サーバーとスキル。ソース公開（PolyForm Shield 1.0.0）。STL と glTF に書き出す。
+
+- https://github.com/jangtrinh/design-os-3d-blender
+
 ### 商用 CAD（参考）
 広く使われる商用 MCAD。相互運用の文脈（STEP 交換、学習資料）に有用。
 
