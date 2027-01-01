@@ -24,6 +24,7 @@ CAD、CAM、CAE ツール間の耐久性のある交換フォーマット。
 
 ## ブラウザで DWG / DXF
 - https://github.com/mlightcad/cad-viewer ![](https://shvyac.github.io/b/mlightcad/cad-viewer.svg) — バックエンド不要、ブラウザだけで動く DXF/DWG ビューア／エディタ（Three.js/WebGL）
+- https://github.com/OopsSec/splan2dxf — ブラウザ上で ABACOM sPlan 8 の回路図を開き、編集可能な DXF に変換するツール（MIT）。sPlan 7 はベータ対応。
 
 ## UFF / MDF（試験 ↔ CAE）
 - UFF Dataset 58/55 — モード／FRF 交換（TAC の pyUFF を参照）
