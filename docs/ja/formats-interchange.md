@@ -25,6 +25,9 @@ CAD、CAM、CAE ツール間の耐久性のある交換フォーマット。
 ## ブラウザで DWG / DXF
 - https://github.com/mlightcad/cad-viewer ![](https://shvyac.github.io/b/mlightcad/cad-viewer.svg) — バックエンド不要、ブラウザだけで動く DXF/DWG ビューア／エディタ（Three.js/WebGL）
 
+## コマンドラインで DWG / DXF
+- https://github.com/Archee-Studio/cadaver ![](https://shvyac.github.io/b/Archee-Studio/cadaver.svg) — DWG/DXF を読み込み・編集・変換し、PNG・SVG・PDF に描画するヘッドレス CLI。CAD ソフト不要（MPL-2.0、リサーチプレビュー、macOS/Linux）
+
 ## UFF / MDF（試験 ↔ CAE）
 - UFF Dataset 58/55 — モード／FRF 交換（TAC の pyUFF を参照）
 - ASAM MDF/MF4 — 計測ログ（TAC の asammdf を参照）

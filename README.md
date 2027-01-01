@@ -46,6 +46,7 @@ Useful CAD / CAM / CAE resources — mechanical design, manufacturing and CNC, s
   - [IGES](docs/en/formats-interchange.md#iges)
   - [Mesh / viz formats](docs/en/formats-interchange.md#mesh--viz-formats)
   - [DWG / DXF in the browser](docs/en/formats-interchange.md#dwg--dxf-in-the-browser)
+  - [DWG / DXF command line](docs/en/formats-interchange.md#dwg--dxf-command-line)
   - [UFF / MDF (test ↔ CAE)](docs/en/formats-interchange.md#uff--mdf-test--cae)
   - [cadmpeg](docs/en/formats-interchange.md#cadmpeg)
 - [EDA](docs/en/eda.md)
