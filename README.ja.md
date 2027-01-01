@@ -43,6 +43,7 @@
   - [IGES](docs/ja/formats-interchange.md#iges)
   - [メッシュ／可視化フォーマット](docs/ja/formats-interchange.md#メッシュ可視化フォーマット)
   - [ブラウザで DWG / DXF](docs/ja/formats-interchange.md#ブラウザで-dwg--dxf)
+  - [コマンドラインで DWG / DXF](docs/ja/formats-interchange.md#コマンドラインで-dwg--dxf)
   - [UFF / MDF（試験 ↔ CAE）](docs/ja/formats-interchange.md#uff--mdf試験--cae)
   - [cadmpeg](docs/ja/formats-interchange.md#cadmpeg)
 - [EDA](docs/ja/eda.md)

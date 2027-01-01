@@ -27,6 +27,9 @@ Legacy surface/wireframe exchange (still common in older pipelines). Prefer STEP
 - https://github.com/mlightcad/cad-viewer ![](https://shvyac.github.io/b/mlightcad/cad-viewer.svg) — fully client-side DXF/DWG viewer and editor (Three.js/WebGL, no backend)
 - https://github.com/truedraftcad/truedraft-cad ![](https://shvyac.github.io/b/truedraftcad/truedraft-cad.svg) — open-source (AGPL-3.0) browser 2D/3D architectural floor plan CAD with layered AutoCAD R12 DXF import/export, vector PDF blueprints, and watertight FDM STL export (https://www.truedraftcad.com/)
 
+## DWG / DXF command line
+- https://github.com/Archee-Studio/cadaver ![](https://shvyac.github.io/b/Archee-Studio/cadaver.svg) — headless CLI that reads, edits and converts DWG/DXF and renders PNG, SVG and PDF; no CAD program needed (MPL-2.0, research preview, macOS/Linux)
+
 ## UFF / MDF (test ↔ CAE)
 - UFF Dataset 58/55 — modal/FRF interchange (see pyUFF under TAC)
 - ASAM MDF/MF4 — measurement logs (see asammdf under TAC)
