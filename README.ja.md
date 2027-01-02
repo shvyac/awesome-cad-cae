@@ -37,6 +37,7 @@
   - [pythonocc / OCP](docs/ja/cad-kernels-scripting.md#pythonocc--ocp)
   - [Manifold](docs/ja/cad-kernels-scripting.md#manifold)
   - [Truck](docs/ja/cad-kernels-scripting.md#truck)
+  - [Arc](docs/ja/cad-kernels-scripting.md#arc)
   - [歯車設計（FreeCAD Gears / py_gearworks / cq_gears）](docs/ja/cad-kernels-scripting.md#歯車設計freecad-gears--py_gearworks--cq_gears)
 - [フォーマットと交換](docs/ja/formats-interchange.md)
   - [STEP (ISO 10303)](docs/ja/formats-interchange.md#step-iso-10303)

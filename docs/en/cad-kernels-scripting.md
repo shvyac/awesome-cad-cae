@@ -40,6 +40,11 @@ Rust B-Rep CAD kernel by RICOS (Japan) — modular crates for NURBS geometry, to
 
 - https://github.com/ricosjp/truck ![](https://shvyac.github.io/b/ricosjp/truck.svg)
 
+## Arc
+Text language for mechanical parts (Rust, Apache-2.0, early stage) — one file holds the shape, fits and rules; the compiler checks it and writes drawings (PDF/DXF/DWG), STEP, STL and a parts list. CLI and MCP server.
+
+- https://github.com/Archee-Studio/arc ![](https://shvyac.github.io/b/Archee-Studio/arc.svg)
+
 ## Gear design (FreeCAD Gears / py_gearworks / cq_gears)
 Parametric gear generators: a FreeCAD workbench for involute, cycloid, bevel, worm and timing gears (FreeCAD Gears), accurate gears and gear pairs on build123d (py_gearworks), and spur / helical / bevel gears, racks and planetary gearsets on CadQuery (cq_gears; no updates since December 2024).
 
