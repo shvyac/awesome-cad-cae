@@ -40,6 +40,7 @@ Useful CAD / CAM / CAE resources — mechanical design, manufacturing and CNC, s
   - [pythonocc / OCP](docs/en/cad-kernels-scripting.md#pythonocc--ocp)
   - [Manifold](docs/en/cad-kernels-scripting.md#manifold)
   - [Truck](docs/en/cad-kernels-scripting.md#truck)
+  - [Arc](docs/en/cad-kernels-scripting.md#arc)
   - [Gear design (FreeCAD Gears / py_gearworks / cq_gears)](docs/en/cad-kernels-scripting.md#gear-design-freecad-gears--py_gearworks--cq_gears)
 - [Formats & interchange](docs/en/formats-interchange.md)
   - [STEP (ISO 10303)](docs/en/formats-interchange.md#step-iso-10303)

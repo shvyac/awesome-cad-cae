@@ -40,6 +40,11 @@ RICOS（日本）による Rust 製 B-Rep CAD カーネル。NURBS / トポロ�
 
 - https://github.com/ricosjp/truck ![](https://shvyac.github.io/b/ricosjp/truck.svg)
 
+## Arc
+機械部品を記述するテキスト言語（Rust、Apache-2.0、初期段階）。形状・はめあい・ルールを 1 つのファイルに書き、コンパイラが検査して図面（PDF/DXF/DWG）、STEP、STL、部品表を出力する。CLI と MCP サーバー付き。
+
+- https://github.com/Archee-Studio/arc ![](https://shvyac.github.io/b/Archee-Studio/arc.svg)
+
 ## 歯車設計（FreeCAD Gears / py_gearworks / cq_gears）
 パラメトリックな歯車生成ツール。インボリュート、サイクロイド、かさ歯車、ウォーム、タイミングギアに対応する FreeCAD ワークベンチ（FreeCAD Gears）、build123d で正確な歯車と歯車対を作る py_gearworks、CadQuery で平・はすば・かさ歯車、ラック、遊星歯車を作る cq_gears（2024 年 12 月以降更新なし）。
 
